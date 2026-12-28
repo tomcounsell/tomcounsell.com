@@ -277,6 +277,7 @@ Open source: github.com/tomcounsell/ai
 
 ```
 Purdue University — B.S. Computer Science, 2009
+Claude Certified Architect – Professional — Anthropic, 2026 (https://www.credly.com/badges/4da24caf-6f4c-45ab-9704-535c22400f2f/public_url)
 AWS Certified Solutions Architect — Singapore, 2015
 Y Combinator — Remote Batch, 2018
 StartupYard Accelerator — Prague, 2018

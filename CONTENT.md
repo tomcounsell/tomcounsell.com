@@ -28,6 +28,7 @@ Engineering Leader | AI/Web3 Architect | $50M+ Products Delivered
 - **LinkedIn:** https://linkedin.com/in/tomcounsell
 - **Wellfound (AngelList):** https://wellfound.com/u/tomcounsell
 - **GitHub:** https://github.com/tomcounsell
+- **Claude:** https://claude.ai/u/tomcounsell
 - **Stack Overflow:** https://stackoverflow.com/users/2102461/tomcounsell
 - **Telegram:** https://t.me/tomcounsell
 
