@@ -41,6 +41,25 @@ Engineering Leader | AI/Web3 Architect | $50M+ Products Delivered
 
 ## Professional Experience
 
+### Mastery
+**Role:** CTO (fractional; concurrent with Cyndra AI and PsyOptimal)
+**Period:** Oct 2026-present
+**Logo:** static/img/mastery.png (white M mark on black, from the brand assets)
+**URL:** https://www.masteryhq.io
+
+**Description (Primary):**
+Mastery is the AI coach for human performance, starting with competitive athletes and teams. Tom leads the technology as it expands to serve custom coaches for every team and audience.
+
+**Additional Details:**
+- Directed the creation of a managed prompt library which serves all members and is the foundation for custom coaches.
+- Cut failed voice-call starts from 8.1% to 1.3%, with the coach speaking about 2 seconds sooner.
+- Built the company's command center, with sales, billing, support and coach prompts in one place: fully automated post-sale onboarding.
+- Put Claude skills and a full AI employee, Valor Engels, to work across product and engineering teams. Speed rose significantly.
+
+**Technologies:** AI coaching, voice AI, iOS, AI employees, revenue automation
+
+---
+
 ### Cyndra AI
 **Role:** CTO
 **Period:** May 2026-present

@@ -91,6 +91,19 @@ Each position is its own mini-story. Open with the situation, punch with bullets
 
 ---
 
+### Mastery — CTO (Oct 2026 - Present)
+
+```
+Mastery is the AI coach for human performance, starting with competitive athletes and teams. Tom leads the technology as it expands to serve custom coaches for every team and audience.
+
+- Directed the creation of a managed prompt library which serves all members and is the foundation for custom coaches.
+- Cut failed voice-call starts from 8.1% to 1.3%, with the coach speaking about 2 seconds sooner.
+- Built the company's command center, with sales, billing, support and coach prompts in one place: fully automated post-sale onboarding.
+- Put Claude skills and a full AI employee, Valor Engels, to work across product and engineering teams. Speed rose significantly.
+```
+
+---
+
 ### Cyndra AI — CTO (May 2026 - Present)
 
 ```
